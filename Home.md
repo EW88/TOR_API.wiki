@@ -1,5 +1,5 @@
 ### Search Restaurants
-GET [tor.ethanwang.ca/api/restaurants/search](tor.ethanwang.ca/restaurants/search)
+GET [http://tor.ethanwang.ca/api/restaurants/search](http://tor.ethanwang.ca/restaurants/search)
 
 @param: keyword
 
@@ -39,7 +39,7 @@ result:
 
 
 ### Get Restaurant by Id
-GET [tor.ethanwang.ca/api/restaurants/{id}](tor.ethanwang.ca/restaurants/{id})
+GET [http://tor.ethanwang.ca/api/restaurants/{id}](http://tor.ethanwang.ca/restaurants/{id})
 
 @param: id
 
@@ -115,7 +115,7 @@ Result:
 ```
 
 ## Post Review
-POST [tor.ethanwang.ca/api/reviews](tor.ethanwang.ca/api/reviews)
+POST [http://tor.ethanwang.ca/api/reviews](http://tor.ethanwang.ca/api/reviews)
 
 param: restaurant_id, user_id, user_name, rating, comment
 
