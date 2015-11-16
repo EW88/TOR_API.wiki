@@ -3,7 +3,7 @@ GET [http://tor.ethanwang.ca/api/restaurants/search](http://tor.ethanwang.ca/res
 
 @param: keyword
 
-result:
+Result:
 ```
 {  
     "status":1,
@@ -14,7 +14,7 @@ result:
             "name":"ABC",
             "type":"DEF",
             "tel":"6471234567",
-            "address":"10 Moonstone Byway Toronto ON M2H 3J3",
+            "address":"147 Finch Ave W Toronto ON",
             "latitude":"43.8014325",
             "longitude":"-79.35439910000002",
             "description":"This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant!",
@@ -53,7 +53,7 @@ Result:
         "name":"ABC",
         "type":"DEF",
         "tel":"6471234567",
-        "address":"147 Finch Ave W Toronto ON ",
+        "address":"147 Finch Ave W Toronto ON",
         "latitude":"43.7768036",
         "longitude":"-79.4281451",
         "description":"This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant! This is a nice restaurant!",
